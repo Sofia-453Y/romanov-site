@@ -1,0 +1,21 @@
+romanov-site/
+├── index.html      — главная страница с карточками всех 17 правителей
+├── style.css       — общий стиль
+└── pages/
+    ├── mikhail.html
+    ├── alexei.html
+    ├── fyodor.html
+    ├── peter1.html
+    ├── catherine1.html
+    ├── peter2.html
+    ├── anna.html
+    ├── ivan6.html
+    ├── elizabeth.html
+    ├── peter3.html
+    ├── catherine2.html
+    ├── paul1.html
+    ├── alexander1.html
+    ├── nicholas1.html
+    ├── alexander2.html
+    ├── alexander3.html
+    └── nicholas2.html
